@@ -1,0 +1,59 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "duitku-budget",
+          "appId": "1:511693289055:android:99a8a33d6e50db1b824dea",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "duitku-budget",
+          "configurations": {
+            "android": "1:511693289055:android:99a8a33d6e50db1b824dea",
+            "ios": "1:511693289055:ios:ddc0f2c844a95b92824dea",
+            "macos": "1:511693289055:ios:ddc0f2c844a95b92824dea",
+            "web": "1:511693289055:web:648c1421bd5c7496824dea",
+            "windows": "1:511693289055:web:994ae2a02f71d6f1824dea"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "headers": [
+      {
+        "source": "/index.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "/flutter_service_worker.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, no-store, must-revalidate"
+          }
+        ]
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

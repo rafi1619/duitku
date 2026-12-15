@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "511693289055",
+    "firebase_url": "https://duitku-budget-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "duitku-budget",
+    "storage_bucket": "duitku-budget.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511693289055:android:99a8a33d6e50db1b824dea",
+        "android_client_info": {
+          "package_name": "com.example.duitku"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "511693289055-slmleu08jl9hkbonionctcjhes2utter.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAl-MtzLBZSiHt6ROZXvda6kiB5uw57W2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "511693289055-slmleu08jl9hkbonionctcjhes2utter.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "511693289055-r2od70f2kce3ro0lbqkbcqsp3k01513p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.duitku"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
